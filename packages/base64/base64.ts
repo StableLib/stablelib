@@ -72,7 +72,7 @@ export class Coder {
         }
         const paddingLength = this._getPaddingLength(s);
         const length = s.length - paddingLength;
-        if (length % 4 === 1) {
+        if (length % 4 === 1 || (this._paddingCharacter && s.length % 4 !== 0)) {
             throw new Error("Base64Coder: incorrect length for decoding");
         }
         const out = new Uint8Array(this.maxDecodedLength(length));

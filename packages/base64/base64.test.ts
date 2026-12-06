@@ -44,7 +44,8 @@ const badVectors = [
     "Zm9v!",
     "Zm9v\n",
     "Zm9vYmFy*",
-    "Zm9vX=="
+    "Zm9vX==",
+    "Zm9v="
 ];
 
 describe("Base64", () => {
